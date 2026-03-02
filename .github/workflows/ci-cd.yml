@@ -78,7 +78,7 @@ jobs:
       - name: Verify artifacts
         run: ls -lah dist/
       - name: Upload artifacts
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: python-package-distributions
           path: dist/
